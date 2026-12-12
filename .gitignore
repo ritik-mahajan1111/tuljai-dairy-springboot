@@ -33,3 +33,6 @@ uploads/
 
 # Java build output
 **/target/
+
+# Database backups (contain real data)
+*.sql
