@@ -8,15 +8,12 @@ Manage dairy customers, daily milk entries (morning / evening), payments and com
 | Frontend | React 19 · Vite · React Router | [`react-frontend/`](react-frontend/) |
 | Database | MySQL 8 | — |
 
-> The old Node.js version is still in `backend/` and `frontend/`. The Spring Boot backend uses the **same tables and API routes**, so it works with the existing MySQL database and existing passwords.
-
 ---
 
 ## ⚡ Quick start (Windows)
 
 1. Make sure MySQL is running and `springboot-backend/.env` has your DB password (copy from `.env.example`).
-2. Close any old `frontend/` dev server (it also uses port 5173).
-3. Double-click **`start-dairy.cmd`** — it starts the backend and frontend and opens http://localhost:5173.
+2. Double-click **`start-dairy.cmd`** — it starts the backend and frontend and opens http://localhost:5173.
 
 ## 1. Requirements
 
