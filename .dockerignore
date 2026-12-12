@@ -1,0 +1,6 @@
+react-frontend
+**/node_modules
+**/target
+**/.env
+*.sql
+.git
