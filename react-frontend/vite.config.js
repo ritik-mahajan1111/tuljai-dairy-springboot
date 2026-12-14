@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["icons/icon.svg", "icons/apple-touch-icon.png", "icons/favicon-64.png"],
+      includeAssets: ["icons/apple-touch-icon.png", "icons/favicon-64.png"],
       manifest: {
         id: "/",
         name: "Tuljai Dairy",
