@@ -1,6 +1,7 @@
 import { FaBook, FaTint, FaUsers } from "react-icons/fa";
 import { useLanguage } from "../i18n/LanguageContext";
 import { LanguageSelect } from "../components/layout/AppLayout";
+import InstallButton from "../pwa/InstallButton";
 
 /** Two-column layout shared by Login and Register. */
 const AuthShell = ({ children, wide }) => {
@@ -54,6 +55,9 @@ const AuthShell = ({ children, wide }) => {
           <LanguageSelect />
         </div>
         <div className={`auth-card ${wide ? "wide" : ""}`}>{children}</div>
+        <div className={`auth-install ${wide ? "wide" : ""}`}>
+          <InstallButton />
+        </div>
       </section>
     </div>
   );

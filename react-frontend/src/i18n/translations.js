@@ -2,6 +2,10 @@
 // Placeholders like {count} are filled by t("key", { count })
 
 const en = {
+  installApp: "Install App",
+  installDone: "App installed! Open it from your home screen.",
+  installIosHint: "iPhone: tap the Share button, then 'Add to Home Screen'.",
+  offlineNotice: "No internet. Changes cannot be saved until you are back online.",
   // Navigation
   dashboard: "Dashboard",
   customers: "Customers",
@@ -254,6 +258,10 @@ const en = {
 };
 
 const hi = {
+  installApp: "ऐप इंस्टॉल करें",
+  installDone: "ऐप इंस्टॉल हो गया! होम स्क्रीन से खोलें।",
+  installIosHint: "iPhone: Share बटन दबाएँ, फिर 'Add to Home Screen' चुनें।",
+  offlineNotice: "इंटरनेट नहीं है। ऑनलाइन होने तक बदलाव सेव नहीं होंगे।",
   dashboard: "डैशबोर्ड",
   customers: "ग्राहक",
   addCustomer: "ग्राहक जोड़ें",
@@ -497,6 +505,10 @@ const hi = {
 };
 
 const mr = {
+  installApp: "ॲप इंस्टॉल करा",
+  installDone: "ॲप इंस्टॉल झाले! होम स्क्रीनवरून उघडा.",
+  installIosHint: "iPhone: Share बटण दाबा, मग 'Add to Home Screen' निवडा.",
+  offlineNotice: "इंटरनेट नाही. ऑनलाइन होईपर्यंत बदल सेव्ह होणार नाहीत.",
   dashboard: "डॅशबोर्ड",
   customers: "ग्राहक",
   addCustomer: "ग्राहक जोडा",

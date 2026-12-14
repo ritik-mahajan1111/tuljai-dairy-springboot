@@ -17,6 +17,8 @@ import {
 import { useAuth } from "../../context/AuthContext";
 import { LANGUAGES, useLanguage } from "../../i18n/LanguageContext";
 import { Avatar, Select } from "../ui";
+import InstallButton from "../../pwa/InstallButton";
+import { useOnline } from "../../pwa/install";
 
 const NAV = [
   { to: "/dashboard", key: "dashboard", icon: <FaHome /> },
@@ -114,6 +116,7 @@ const AppLayout = () => {
   const { user } = useAuth();
   const location = useLocation();
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const online = useOnline();
 
   useEffect(() => {
     setSidebarOpen(false);
@@ -172,6 +175,7 @@ const AppLayout = () => {
             <strong>{user?.dairyName || "Tuljai Dairy"}</strong>
             {t("sidebarTagline")}
           </div>
+          <InstallButton />
         </div>
       </aside>
 
@@ -196,6 +200,8 @@ const AppLayout = () => {
             <UserMenu />
           </div>
         </header>
+
+        {!online && <div className="offline-bar">⚠️ {t("offlineNotice")}</div>}
 
         <main className="app-content" key={location.pathname}>
           <Outlet />

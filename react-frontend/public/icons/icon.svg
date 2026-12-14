@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4361ee"/><stop offset=".5" stop-color="#3a86ff"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <g transform="translate(256 262) scale(1) translate(-256 -256)">
+    <ellipse cx="256" cy="430" rx="120" ry="16" fill="#0b2a6b" opacity=".18"/>
+    <rect x="206" y="72" width="100" height="40" rx="12" fill="#ffffff"/>
+    <rect x="200" y="104" width="112" height="22" rx="8" fill="#dbe6ff"/>
+    <path d="M214 126 h84 v28 c0 14 52 40 52 84 v162 c0 20 -16 34 -36 34 h-116 c-20 0 -36 -14 -36 -34 v-162 c0 -44 52 -70 52 -84 z" fill="url(#m)"/>
+    <path d="M162 262 c30 -18 60 18 94 0 c34 -18 64 18 94 0 v138 c0 20 -16 34 -36 34 h-116 c-20 0 -36 -14 -36 -34 z" fill="#4361ee" opacity=".14"/>
+    <rect x="186" y="286" width="140" height="84" rx="18" fill="#4361ee"/>
+    <text x="256" y="344" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="50" fill="#ffffff">TD</text>
+  </g>
+</svg>
