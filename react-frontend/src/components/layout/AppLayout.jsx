@@ -137,7 +137,7 @@ const AppLayout = () => {
 
       <aside className={`sidebar ${sidebarOpen ? "open" : ""}`}>
         <div className="brand">
-          <div className="brand-logo">🥛</div>
+          <img className="brand-logo" src="/icons/pwa-192.png" alt="Tuljai Dairy" />
           <div>
             <div className="brand-name">Tuljai Dairy</div>
             <div className="brand-sub">{t("managementSystem")}</div>

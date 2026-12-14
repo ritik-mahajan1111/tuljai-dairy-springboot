@@ -17,7 +17,7 @@ const AuthShell = ({ children, wide }) => {
     <div className="auth">
       <section className="auth-hero">
         <div className="brand">
-          <div className="brand-logo">🥛</div>
+          <img className="brand-logo" src="/icons/pwa-192.png" alt="Tuljai Dairy" />
           <div>
             <div className="brand-name">Tuljai Dairy</div>
             <div className="brand-sub">{t("managementSystem")}</div>
@@ -49,7 +49,7 @@ const AuthShell = ({ children, wide }) => {
       <section className="auth-panel">
         <div className="auth-panel-top">
           <div className="brand">
-            <div className="brand-logo">🥛</div>
+            <img className="brand-logo" src="/icons/pwa-192.png" alt="Tuljai Dairy" />
             <div className="brand-name">Tuljai Dairy</div>
           </div>
           <LanguageSelect />

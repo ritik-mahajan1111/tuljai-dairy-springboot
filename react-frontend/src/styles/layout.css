@@ -27,14 +27,11 @@
 }
 
 .brand-logo {
-  width: 44px;
-  height: 44px;
-  border-radius: 14px;
-  background: var(--gradient);
-  display: grid;
-  place-items: center;
-  font-size: 22px;
-  box-shadow: 0 10px 24px -8px rgba(67, 97, 238, 0.9);
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.35));
   flex-shrink: 0;
 }
 
@@ -267,7 +264,8 @@
 .auth-hero::after { width: 300px; height: 300px; left: -100px; bottom: -110px; }
 
 .auth-hero .brand { padding: 0; position: relative; z-index: 1; }
-.auth-hero .brand-logo { background: rgba(255, 255, 255, 0.16); box-shadow: none; backdrop-filter: blur(6px); }
+.auth-hero .brand-logo { width: 64px; height: 64px; }
+.auth-panel-top .brand-logo { width: 48px; height: 48px; filter: drop-shadow(0 6px 10px rgba(15, 23, 42, 0.2)); }
 .auth-hero .brand-sub { color: rgba(255, 255, 255, 0.7); }
 
 .auth-hero-body { margin: auto 0; position: relative; z-index: 1; max-width: 480px; }
